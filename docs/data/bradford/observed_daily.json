@@ -91813,6 +91813,13 @@
   },
   {
     "date": "2026-11-29",
+    "tmax": 46.0,
+    "tmin": 30.0,
+    "precip": 0.06,
+    "snow": null
+  },
+  {
+    "date": "2026-11-30",
     "tmax": null,
     "tmin": null,
     "precip": null,
