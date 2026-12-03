@@ -91827,13 +91827,20 @@
   },
   {
     "date": "2026-12-01",
-    "tmax": null,
-    "tmin": null,
-    "precip": null,
-    "snow": null
+    "tmax": 75.0,
+    "tmin": 41.0,
+    "precip": 0.0,
+    "snow": 0.0
   },
   {
     "date": "2026-12-02",
+    "tmax": 77.0,
+    "tmin": 53.0,
+    "precip": 0.0,
+    "snow": null
+  },
+  {
+    "date": "2026-12-03",
     "tmax": null,
     "tmin": null,
     "precip": null,
