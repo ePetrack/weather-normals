@@ -91837,10 +91837,17 @@
     "tmax": 77.0,
     "tmin": 53.0,
     "precip": 0.0,
-    "snow": null
+    "snow": 0.0
   },
   {
     "date": "2026-12-03",
+    "tmax": 81.0,
+    "tmin": 65.0,
+    "precip": 1.67,
+    "snow": 0.0
+  },
+  {
+    "date": "2026-12-04",
     "tmax": null,
     "tmin": null,
     "precip": null,
