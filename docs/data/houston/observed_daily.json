@@ -91848,6 +91848,13 @@
   },
   {
     "date": "2026-12-04",
+    "tmax": 84.0,
+    "tmin": 72.0,
+    "precip": 0.0,
+    "snow": 0.0
+  },
+  {
+    "date": "2026-12-05",
     "tmax": null,
     "tmin": null,
     "precip": null,
