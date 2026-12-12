@@ -91865,7 +91865,7 @@
     "tmax": 77.0,
     "tmin": 57.0,
     "precip": 0.09,
-    "snow": null
+    "snow": 0.0
   },
   {
     "date": "2026-12-07",
@@ -91890,13 +91890,20 @@
   },
   {
     "date": "2026-12-10",
+    "tmax": 69.0,
+    "tmin": 45.0,
+    "precip": 0.0,
+    "snow": 0.0
+  },
+  {
+    "date": "2026-12-11",
     "tmax": null,
     "tmin": null,
     "precip": null,
     "snow": null
   },
   {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "tmax": null,
     "tmin": null,
     "precip": null,
