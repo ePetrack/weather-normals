@@ -91904,13 +91904,20 @@
   },
   {
     "date": "2026-12-12",
+    "tmax": 77.0,
+    "tmin": 57.0,
+    "precip": 0.01,
+    "snow": 0.0
+  },
+  {
+    "date": "2026-12-13",
     "tmax": null,
     "tmin": null,
     "precip": null,
     "snow": null
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "tmax": null,
     "tmin": null,
     "precip": null,
