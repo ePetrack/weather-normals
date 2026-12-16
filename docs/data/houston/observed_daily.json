@@ -91918,13 +91918,20 @@
   },
   {
     "date": "2026-12-14",
+    "tmax": 53.0,
+    "tmin": 43.0,
+    "precip": null,
+    "snow": 0.0
+  },
+  {
+    "date": "2026-12-15",
     "tmax": null,
     "tmin": null,
     "precip": null,
     "snow": null
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "tmax": null,
     "tmin": null,
     "precip": null,
