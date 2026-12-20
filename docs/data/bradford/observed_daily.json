@@ -91953,6 +91953,13 @@
   },
   {
     "date": "2026-12-19",
+    "tmax": 27.0,
+    "tmin": 23.0,
+    "precip": 0.03,
+    "snow": null
+  },
+  {
+    "date": "2026-12-20",
     "tmax": null,
     "tmin": null,
     "precip": null,
