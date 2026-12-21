@@ -91956,10 +91956,17 @@
     "tmax": 65.0,
     "tmin": 40.0,
     "precip": 0.0,
-    "snow": null
+    "snow": 0.0
   },
   {
     "date": "2026-12-20",
+    "tmax": 60.0,
+    "tmin": 46.0,
+    "precip": 0.35,
+    "snow": 0.0
+  },
+  {
+    "date": "2026-12-21",
     "tmax": null,
     "tmin": null,
     "precip": null,
