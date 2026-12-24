@@ -91977,10 +91977,17 @@
     "tmax": 76.0,
     "tmin": 64.0,
     "precip": 1.02,
-    "snow": null
+    "snow": 0.0
   },
   {
     "date": "2026-12-23",
+    "tmax": 72.0,
+    "tmin": 40.0,
+    "precip": 0.94,
+    "snow": null
+  },
+  {
+    "date": "2026-12-24",
     "tmax": null,
     "tmin": null,
     "precip": null,
