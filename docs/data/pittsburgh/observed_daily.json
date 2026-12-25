@@ -91988,6 +91988,13 @@
   },
   {
     "date": "2026-12-24",
+    "tmax": 61.0,
+    "tmin": 29.0,
+    "precip": 0.34,
+    "snow": null
+  },
+  {
+    "date": "2026-12-25",
     "tmax": null,
     "tmin": null,
     "precip": null,
