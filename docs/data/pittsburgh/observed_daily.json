@@ -91997,11 +91997,18 @@
     "date": "2026-12-25",
     "tmax": 33.0,
     "tmin": 26.0,
-    "precip": null,
+    "precip": 0.01,
     "snow": 0.3
   },
   {
     "date": "2026-12-26",
+    "tmax": 45.0,
+    "tmin": 30.0,
+    "precip": 0.0,
+    "snow": 0.0
+  },
+  {
+    "date": "2026-12-27",
     "tmax": null,
     "tmin": null,
     "precip": null,
