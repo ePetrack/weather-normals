@@ -92040,10 +92040,17 @@
     "tmax": 42.0,
     "tmin": 21.0,
     "precip": 0.0,
-    "snow": null
+    "snow": 0.0
   },
   {
     "date": "2027-01-01",
+    "tmax": 38.0,
+    "tmin": 22.0,
+    "precip": 0.0,
+    "snow": 0.0
+  },
+  {
+    "date": "2027-01-02",
     "tmax": null,
     "tmin": null,
     "precip": null,

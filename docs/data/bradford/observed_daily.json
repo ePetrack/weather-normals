@@ -92044,6 +92044,13 @@
   },
   {
     "date": "2027-01-01",
+    "tmax": 37.0,
+    "tmin": 18.0,
+    "precip": null,
+    "snow": null
+  },
+  {
+    "date": "2027-01-02",
     "tmax": null,
     "tmin": null,
     "precip": null,
